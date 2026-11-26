@@ -1,0 +1,8 @@
+# enumerate() 带索引遍历 与f-string 格式化
+# emumerate（）遍历序列同时生成带序列号与元素值
+# f"" 用于字符串拼接 {} 这个不会会解析成变量 
+
+tasks=["环境配置","基础语法","实战项目"]
+progeress = 0.66666
+for sort,item in enumerate(tasks,start=1):
+    print(f"第{sort}步进行的是{item}当前进度为{progeress:.1%}")

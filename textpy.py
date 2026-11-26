@@ -1,0 +1,1 @@
+print("配置成功vscode")
